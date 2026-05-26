@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- Tell the browser to be responsive to screen width -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <!-- Favicon icon -->
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon.png">
+    <title>CRS-Receipt | Users</title>
+    <!-- Bootstrap Core CSS -->
+    <link href="../assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../assets/plugins/bootstrap-switch/bootstrap-switch.min.css" rel="stylesheet">
+    <link href="../assets/plugins/toast-master/css/jquery.toast.css" rel="stylesheet">
+    <link href="../assets/plugins/typeahead.js-master/dist/typehead-min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <!-- You can change the theme colors from here -->
+    <link href="css/colors/blue.css" id="theme" rel="stylesheet">
+   
+</head>
+
+<body class="fix-header fix-sidebar card-no-border logo-center">
+    <!-- ============================================================== -->
+    <!-- Preloader - style you can find in spinners.css -->
+    <!-- ============================================================== -->
+    <div class="preloader">
+        <svg class="circular" viewBox="25 25 50 50">
+            <circle class="path" cx="50" cy="50" r="20" fill="none" stroke-width="2" stroke-miterlimit="10" /> </svg>
+    </div>
+    <!-- ============================================================== -->
+    <!-- Main wrapper - style you can find in pages.scss -->
+    <!-- ============================================================== -->
+    <div id="main-wrapper">
+        <!-- ============================================================== -->
+        <!-- Topbar header - style you can find in pages.scss -->
+        <!-- ============================================================== -->
+        <header class="topbar">
+            <nav class="navbar top-navbar navbar-expand-md navbar-light">
+                <!-- ============================================================== -->
+                <!-- Logo -->
+                <!-- ============================================================== -->
+                <div class="navbar-header">
+                    <a class="navbar-brand" href="index.html">
+                        <!-- Logo icon --><b>
+                            <!--You can put here icon as well // <i class="wi wi-sunset"></i> //-->
+                            <!-- Dark Logo icon -->
+                            <img src="../assets/images/logo-icon.png" alt="homepage" class="dark-logo" />
+                            <!-- Light Logo icon -->
+                            <img src="../assets/images/logo-light-icon.png" alt="homepage" class="light-logo" />
+                        </b>
+                        <!--End Logo icon -->
+                        <!-- Logo text --><span>
+                         <!-- dark Logo text -->
+                         <img src="../assets/images/logo-text.png" alt="homepage" class="dark-logo" />
+                         <!-- Light Logo text -->    
+                         <img src="../assets/images/logo-light-text.png" class="light-logo" alt="homepage" /></span> </a>
+                </div>
+                <!-- ============================================================== -->
+                <!-- End Logo -->
+                <!-- ============================================================== -->
+                <div class="navbar-collapse">
+                    <!-- ============================================================== -->
+                    <!-- toggle and nav items -->
+                    <!-- ============================================================== -->
+                    <ul class="navbar-nav mr-auto mt-md-0">
+                        <!-- This is  -->
+                        <li class="nav-item"> <a class="nav-link nav-toggler hidden-md-up text-muted waves-effect waves-dark" href="javascript:void(0)"><i class="mdi mdi-menu"></i></a> </li>
+                        
+                        <!-- ============================================================== -->
+                        <!-- Messages -->
+                        <!-- ============================================================== -->
+                       
+                        <!-- ============================================================== -->
+                        <!-- End Messages -->
+                        <!-- ============================================================== -->
+                    </ul>
+                    <!-- ============================================================== -->
+                    <!-- User profile and search -->
+                    <!-- ============================================================== -->
+                    <ul class="navbar-nav my-lg-0">
+                        <!-- ============================================================== -->
+                        <!-- Comment -->
+                        <!-- ============================================================== -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-muted text-muted waves-effect waves-dark" href="" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> <i class="mdi mdi-bell"></i>
+<!--                                <div class="notify"> <span class="heartbit"></span> <span class="point"></span> </div>-->
+                            </a>
+                            <div class="dropdown-menu dropdown-menu-right mailbox scale-up">
+                                <ul>
+                                    <li>
+                                        <div class="drop-title">Notifications</div>
+                                    </li>
+                                    <li>
+                                        <div class="message-center">
+                                            <!-- Message -->
+                                            <a href="#">
+                                                <p>There are no notifications</p>
+                                            </a>
+                                            
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a class="nav-link text-center" href="javascript:void(0);"> <strong>Check all notifications</strong> <i class="fa fa-angle-right"></i> </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <!-- ============================================================== -->
+                        <!-- End Comment -->
+                        <!-- ============================================================== -->
+                        
+                        <!-- ============================================================== -->
+                        <!-- Profile -->
+                        <!-- ============================================================== -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-muted waves-effect waves-dark" href="" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="../assets/images/users/1.jpg" alt="user" class="profile-pic" /></a>
+                            <div class="dropdown-menu dropdown-menu-right scale-up">
+                                <ul class="dropdown-user">
+                                    <li>
+                                        <div class="dw-user-box">
+                                            <div class="u-img"><img src="../assets/images/users/1.jpg" alt="user"></div>
+                                            <div class="u-text">
+                                                <h4 class="u-name" style="font-size: 14px !important;">- - -</h4>
+                                                <p class="text-muted u-email" style="font-size: 10px !important;">- - -</p><a href="profile.html" class="btn btn-rounded btn-danger btn-sm">View Profile</a></div>
+                                        </div>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li><a href="#"><i class="ti-user"></i> My Profile</a></li>
+                                    <li role="separator" class="divider"></li>
+                                    <li><a class="logout-btn" href="#"><i class="fa fa-power-off"></i> Logout</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                    
+                    </ul>
+                </div>
+            </nav>
+        </header>
+        <!-- ============================================================== -->
+        <!-- End Topbar header -->
+        <!-- ============================================================== -->
+        <!-- ============================================================== -->
+        <!-- Left Sidebar - style you can find in sidebar.scss  -->
+        <!-- ============================================================== -->
+        <aside class="left-sidebar">
+            <!-- Sidebar scroll-->
+            <div class="scroll-sidebar">
+                <!-- Sidebar navigation-->
+                <nav class="sidebar-nav">
+                    <ul id="sidebarnav">
+                        
+                    </ul>
+                </nav>
+                <!-- End Sidebar navigation -->
+            </div>
+            <!-- End Sidebar scroll-->
+        </aside>
+        <!-- ============================================================== -->
+        <!-- End Left Sidebar - style you can find in sidebar.scss  -->
+        <!-- ============================================================== -->
+        <!-- ============================================================== -->
+        <!-- Page wrapper  -->
+        <!-- ============================================================== -->
+        <div class="page-wrapper">
+            <!-- ============================================================== -->
+            <!-- Container fluid  -->
+            <!-- ============================================================== -->
+            <div class="container-fluid">
+                <!-- ============================================================== -->
+                <!-- Bread crumb and right sidebar toggle -->
+                <!-- ============================================================== -->
+                <div class="row page-titles">
+                    <div class="col-md-5 col-8 align-self-center">
+                        <h3 class="text-themecolor">Users</h3>
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="javascript:void(0)">Users</a></li>
+                            <li class="breadcrumb-item active">User Configuration</li>
+                        </ol>
+                    </div>
+                    <div class="col-md-7 col-4 align-self-center">
+                        <div class="d-flex m-t-10 justify-content-end">
+<!--
+                            <div class="">
+                                <button class="right-side-toggle waves-effect waves-light btn-success btn btn-circle btn-sm pull-right m-l-10"><i class="ti-settings text-white"></i></button>
+                            </div>
+-->
+                        </div>
+                    </div>
+                </div>
+                <!-- ============================================================== -->
+                <!-- End Bread crumb and right sidebar toggle -->
+                <!-- ============================================================== -->
+                <!-- ============================================================== -->
+                <!-- Start Page Content -->
+                <!-- ============================================================== -->
+                <!-- Row -->
+                <div class="row">
+                    <div class="col-md-12" >
+                         <div class="card">
+                            <div class="card-header">
+                                <div class="card-actions">
+                                    <button class="btn btn-sm btn-outline-primary" data-toggle="modal" data-target="#new_user_modal"><i class="fas fa-plus"></i></button>
+                                </div>
+                                <h4 class="card-title">Users</h4>
+                                <h6 class="card-subtitle">Add/Configure users registered to the system</h6>
+                            </div>
+                            <div class="card-body">
+                                <div id="loading_div"><i>Loading . . .</i></div>
+                                <div id="users_content" style="display: none;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Row -->
+                <!-- ============================================================== -->
+                <!-- End PAge Content -->
+                <!-- ============================================================== -->
+
+            </div>
+            <!-- ============================================================== -->
+            <!-- End Container fluid  -->
+            <!-- ============================================================== -->
+            <!-- ============================================================== -->
+            <!-- footer -->
+            <!-- ============================================================== -->
+            <footer class="footer"> © 2019 //CODEIT SOFTWARE</footer>
+            <!-- ============================================================== -->
+            <!-- End footer -->
+            <!-- ============================================================== -->
+        </div>
+        <!-- ============================================================== -->
+        <!-- End Page wrapper  -->
+        <!-- ============================================================== -->
+    </div>
+    <!-- ============================================================== -->
+    <!-- End Wrapper -->
+    <!-- ============================================================== -->
+    
+    
+    <!-- ============================================================== -->
+    <!-- Modals -->
+    <!-- ============================================================== -->
+    <div id="new_user_modal" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true" style="display: none;">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="myLargeModalLabel">New User</h4>
+                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                </div>
+                <form id="frm_new_user">
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="form-group col-md-4">
+                                <label for="user_fname" class="control-label">First Name</label>
+                                <input type="text" class="form-control" id="user_fname" name="f_name" placeholder="Enter first name here." required>
+                                <small class="form-control-feedback"> <i>First Name of the User</i> </small>
+                            </div>
+                            <div class="form-group col-md-4">
+                                <label for="user_mname" class="control-label">Middle Name</label>
+                                <input type="text" class="form-control" id="user_mname" name="m_name" placeholder="Enter middle name here." required>
+                                <small class="form-control-feedback"> <i>Middle Name of the User</i> </small>
+                            </div>
+                            <div class="form-group col-md-4">
+                                <label for="user_lname" class="control-label">Last Name</label>
+                                <input type="text" class="form-control" id="user_lname" name="l_name" placeholder="Enter last name here." required>
+                                <small class="form-control-feedback"> <i>Last Name of the User</i> </small>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="form-group col-md-6">
+                                <label for="user_type" class="control-label">User Type</label>
+                                <select class="form-control number" id="user_type" name="u_type" required></select>
+                                <small class="form-control-feedback"> <i>Choose the user type.</i> </small>
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="user_email" class="control-label">Last Name</label>
+                                <input type="text" class="form-control" id="user_email" name="email" placeholder="Specify the email of the user here." required>
+                                <small class="form-control-feedback"> <i>Email of the User</i> </small>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="form-group col-md-6">
+                                <label for="user_password" class="control-label">User Password</label>
+                                <input type="password" class="form-control" id="user_password" name="password" placeholder="Enter the desired password for the user." required>
+                                <small class="form-control-feedback"> <i>Password for the User</i> </small>
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="confirm_password" class="control-label">Confirm Password</label>
+                                <input type="password" class="form-control" id="confirm_password" placeholder="Re-type the password of the user here." required>
+                                <small class="form-control-feedback"> <i>Confirm password of the User</i> </small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button id="btn_save_user" type="submit" class="btn btn-primary waves-effect text-left" >Save</button>
+                    </div>
+                </form>
+            </div>
+            <!-- /.modal-content -->
+        </div>
+        <!-- /.modal-dialog -->
+    </div>
+    <!-- /.modal -->
+    
+    <div id="edit_user_modal" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true" style="display: none;">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="myLargeModalLabel">Edit User</h4>
+                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                </div>
+                <form id="frm_edit_user">
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="form-group col-md-4">
+                                <label for="user_fname" class="control-label">First Name</label>
+                                <input type="text" class="form-control" id="edit_user_fname" name="f_name" placeholder="Enter first name here." required>
+                                <small class="form-control-feedback"> <i>First Name of the User</i> </small>
+                            </div>
+                            <div class="form-group col-md-4">
+                                <label for="user_mname" class="control-label">Middle Name</label>
+                                <input type="text" class="form-control" id="edit_user_mname" name="m_name" placeholder="Enter middle name here." required>
+                                <small class="form-control-feedback"> <i>Middle Name of the User</i> </small>
+                            </div>
+                            <div class="form-group col-md-4">
+                                <label for="user_lname" class="control-label">Last Name</label>
+                                <input type="text" class="form-control" id="edit_user_lname" name="l_name" placeholder="Enter last name here." required>
+                                <small class="form-control-feedback"> <i>Last Name of the User</i> </small>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="form-group col-md-6">
+                                <label for="user_type" class="control-label">User Type</label>
+                                <select class="form-control number" id="edit_user_type" name="u_type" required></select>
+                                <small class="form-control-feedback"> <i>Choose the user type.</i> </small>
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="user_email" class="control-label">Last Name</label>
+                                <input type="text" class="form-control" id="edit_user_email" name="email" placeholder="Specify the email of the user here." required>
+                                <small class="form-control-feedback"> <i>Email of the User</i> </small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button id="btn_edit_user" type="submit" class="btn btn-primary waves-effect text-left" >Save</button>
+                    </div>
+                    <input type="hidden" id="edit_id_user" name="id">
+                </form>
+            </div>
+            <!-- /.modal-content -->
+        </div>
+        <!-- /.modal-dialog -->
+    </div>
+    <!-- /.modal -->
+    
+    <div id="reset_password_modal" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true" style="display: none;">
+        <div class="modal-dialog modal-md">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="myLargeModalLabel">Reset Password</h4>
+                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                </div>
+                <form id="frm_reset_password">
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="form-group col-md-12">
+                                <label for="user_password" class="control-label">User Password</label>
+                                <div class="input-group">
+                                    <input type="password" class="form-control" id="reset_password" name="password" placeholder="Enter the new password for the user." required>
+                                    <div class="input-group-append">
+                                        <button id="btn_show_reset_password" class="btn btn-secondary" type="button"><i class="fas fa-eye"></i></button>
+                                    </div>
+                                </div>
+                                <small class="form-control-feedback"> <i>New Password for the User</i> </small>
+                            </div>
+                            <div class="form-group col-md-12">
+                                <label for="confirm_password" class="control-label">Confirm Password</label>
+                                <div class="input-group">
+                                    <input type="password" class="form-control" id="reset_confirm_password" placeholder="Re-type the password of the user here." required>
+                                    <div class="input-group-append">
+                                        <button id="btn_show_reset_confirm" class="btn btn-secondary" type="button"><i class="fas fa-eye"></i></button>
+                                    </div>
+                                </div>
+                                <small class="form-control-feedback"> <i>Confirm new password.</i> </small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button id="btn_save_password" type="submit" class="btn btn-primary waves-effect text-left" >Save</button>
+                    </div>
+                    <input type="hidden" id="id_user_reset" name="id_user" />
+                </form>
+            </div>
+            <!-- /.modal-content -->
+        </div>
+        <!-- /.modal-dialog -->
+    </div>
+    <!-- /.modal -->
+    
+    
+    
+    
+    <!-- ============================================================== -->
+    <!-- All Jquery -->
+    <!-- ============================================================== -->
+    <script src="../assets/plugins/jquery/jquery.min.js"></script>
+    <!-- Bootstrap tether Core JavaScript -->
+    <script src="../assets/plugins/popper/popper.min.js"></script>
+    <script src="../assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+    <!-- slimscrollbar scrollbar JavaScript -->
+    <script src="js/jquery.slimscroll.js"></script>
+    <!--Wave Effects -->
+    <script src="js/waves.js"></script>
+   
+    <!--Menu sidebar -->
+    <script src="js/sidebarmenu.js"></script>
+    <!--stickey kit -->
+    <script src="../assets/plugins/sticky-kit-master/dist/sticky-kit.min.js"></script>
+    <script src="../assets/plugins/sparkline/jquery.sparkline.min.js"></script>
+    <script src="../assets/plugins/sparkline/jquery.sparkline.min.js"></script>
+    <!--Toast.js -->
+    <script src="../assets/plugins/toast-master/js/jquery.toast.js"></script>
+    <!-- Typehead Plugin JavaScript -->
+    <script src="../assets/plugins/bootstrap-3-typeahead/bootstrap3-typeahead.js"></script>
+    <!--Custom JavaScript -->
+    <script src="js/custom.js"></script>
+    <!-- This is data table -->
+    <script src="../assets/plugins/datatables/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/1.2.2/js/dataTables.buttons.min.js"></script>
+    <!-- ============================================================== -->
+    <!-- Style switcher -->
+    <!-- ============================================================== -->
+    <script src="../assets/plugins/styleswitcher/jQuery.style.switcher.js"></script>
+    <!-- bt-switch -->
+    <script src="../assets/plugins/bootstrap-switch/bootstrap-switch.min.js"></script>
+    <script type="text/javascript" src="../core/js/functions.js"></script>
+    <script type="text/javascript" src="../core/js/user_session.js?v=1"></script>
+    <script type="text/javascript" src="../core/js/menu.js?v=1"></script>
+    <script type="text/javascript" src="./system_assets/js/users.js?v=1"></script>
+    <script type="text/javascript" src="./system_assets/js/reports.js?v=1"></script>
+    
+</body>
+
+</html>

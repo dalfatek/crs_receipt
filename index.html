@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- Tell the browser to be responsive to screen width -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="CODEIT">
+    <!-- Favicon icon -->
+    <link rel="icon" type="image/png" sizes="16x16" href="./login/assets/images/favicon.png">
+    <title>CRS Receipt System</title>
+    <!-- Bootstrap Core CSS -->
+    <link href="./login/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="./login/plugins/toast-master/css/jquery.toast.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="./login/assets/css/style.css" rel="stylesheet">
+    <link href="./login/assets/css/login_specific.css" rel="stylesheet">
+    <!-- You can change the theme colors from here -->
+    <link href="./login/assets/css/colors/default-dark.css" id="theme" rel="stylesheet">
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+    <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+<![endif]-->
+</head>
+
+<body>
+    <!-- ============================================================== -->
+    <!-- Preloader - style you can find in spinners.css -->
+    <!-- ============================================================== -->
+    <div class="preloader">
+        <svg class="circular" viewBox="25 25 50 50">
+            <circle class="path" cx="50" cy="50" r="20" fill="none" stroke-width="2" stroke-miterlimit="10" /> </svg>
+    </div>
+    <!-- ============================================================== -->
+    <!-- Main wrapper - style you can find in pages.scss -->
+    <!-- ============================================================== -->
+    <section id="wrapper">
+<!--        <div class="login-register" style="background-image:url(assets/images/background/login.jpg);">-->
+        <div class="login-register">
+            <div class="container">
+            <div class="login-box login_logo_card"></div>
+            <div class="login-box login_form_card">
+                <div class="card-body">
+                    <!-- LOGIN FORM -->
+                    <form class="form-horizontal" id="loginform">
+                        <h3 class="login_form_card_title">Welcome to CRS Receipt System</h3>
+                        
+                        <p class="login_intro">Maintain controll of all your accounts, invoices and receipts in one place. Log in to start.</p>
+                        <div class="form-group ">
+                            <div class="col-xs-12">
+                                <div class="input-group">
+                                  <div class="input-group-prepend">
+                                    <span class="input-group-text" id="user-ic"><i class="fa fa-user m-r-5"></i></span>
+                                  </div>
+                                  <input type="text" id="username_txt" name="username" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="user-ic" style="padding-left:10px;" required="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="col-xs-12">
+                                
+                                <div class="input-group">
+                                    <div class="input-group-prepend">
+                                        <span class="input-group-text" id="pass-ic"><i class="fa fa-key m-r-5"></i></span>
+                                    </div>
+                                    <input type="password" id="password_txt" name="password" class="form-control" placeholder="Password" aria-label="Password" aria-describedby="pass-ic" style="padding-left:10px;" required="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="col-md-12">
+                                <div class="checkbox checkbox-primary pull-left p-t-0">
+                                    <input id="checkbox-remember" type="checkbox">
+                                    <label for="checkbox-remember"> Remember me </label>
+                                </div> <a href="javascript:void(0)" id="to-recover" class="text-dark pull-right"><i class="fa fa-lock m-r-5"></i> Forgot pwd?</a>
+                            </div>
+                        </div>
+                        <div class="form-group text-center m-t-20">
+                            <div class="col-xs-12">
+                                <button id="login_btn" class="btn btn-info btn-lg btn-block text-uppercase waves-effect waves-light" type="submit">Log In</button>
+                            </div>
+                        </div>
+                    </form>
+                    <!-- //LOGIN FORM -->
+                    <!-- RECOVER PASSWORD FORM -->
+                    <form class="form-horizontal" id="recoverform">
+                        <div class="form-group ">
+                            <div class="col-xs-12">
+                                <h3>Recover Password</h3>
+                                <p class="text-muted">Enter your Email and instructions will be sent to you! </p>
+                            </div>
+                        </div>
+                        <div class="form-group ">
+                            <div class="col-xs-12">
+                                <input name="recoverEmail" class="form-control" type="text" required="" placeholder="Email"> </div>
+                        </div>
+                        <div class="form-group text-center m-t-20">
+                            <div class="col-xs-12">
+                                <button class="btn btn-primary btn-lg btn-block text-uppercase waves-effect waves-light" type="submit">Reset</button>
+                                <button id="back-recover" class="btn btn-info btn-lg btn-block text-uppercase waves-effect waves-light" type="button">back</button>
+                            </div>
+                        </div>
+                    </form>
+                    <!-- //RECOVER PASSWORD FORM -->
+                </div>
+            </div>
+            </div><!--end of container-->
+        </div>
+    </section>
+    <!-- ============================================================== -->
+    <!-- End Wrapper -->
+    <!-- ============================================================== -->
+    <!-- ============================================================== -->
+    <!-- All Jquery -->
+    <!-- ============================================================== -->
+    <script src="./login/plugins/jquery/jquery.min.js"></script>
+    <!-- Bootstrap tether Core JavaScript -->
+    <script src="./login/plugins/popper/popper.min.js"></script>
+    <script src="./login/plugins/bootstrap/js/bootstrap.min.js"></script>
+    <!-- slimscrollbar scrollbar JavaScript -->
+    <script src="./login/assets/js/jquery.slimscroll.js"></script>
+    <!--Wave Effects -->
+    <script src="./login/assets/js/waves.js"></script>
+    <!--Menu sidebar -->
+    <script src="./login/assets/js/sidebarmenu.js"></script>
+    <!--Toast -->
+    <script src="./login/plugins/toast-master/js/jquery.toast.js"></script>
+    <!--stickey kit -->
+    <script src="./login/plugins/sticky-kit-master/dist/sticky-kit.min.js"></script>
+    <script src="./login/plugins/sparkline/jquery.sparkline.min.js"></script>
+    <!--Custom JavaScript -->
+<!--    <script src="./login/assets/js/custom.min.js"></script>-->
+    <!-- ============================================================== -->
+    <!-- Style switcher -->
+    <!-- ============================================================== -->
+    <script src="./login/plugins/styleswitcher/jQuery.style.switcher.js"></script>
+    <!-- SCRIPT For Login Functions -->
+    <script src="./core/js/functions.js"></script>
+    <script src="./login/system_assets/js/login.js?v=23"></script>
+</body>
+
+</html>
